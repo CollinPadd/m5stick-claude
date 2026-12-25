@@ -54,3 +54,7 @@ user is holding a button and waiting.
 M5StickC Plus. PDM mic on `MIC_CLK 0` / `MIC_DATA 34`, 16 kHz, 3 s max capture.
 Screen dimming and ESP32 deep sleep with wake-on-button. Needs the SiLabs CP210x
 USB-serial driver to flash.
+
+---
+
+Built by [Collin Paddock](https://github.com/CollinPadd).
